@@ -1,0 +1,14 @@
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\bin\Debug\net10.0\ConsoleAppCapify.exe
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\bin\Debug\net10.0\ConsoleAppCapify.deps.json
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\bin\Debug\net10.0\ConsoleAppCapify.runtimeconfig.json
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\bin\Debug\net10.0\ConsoleAppCapify.dll
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\bin\Debug\net10.0\ConsoleAppCapify.pdb
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ConsoleAppCapify.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ConsoleAppCapify.AssemblyInfoInputs.cache
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ConsoleAppCapify.AssemblyInfo.cs
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ConsoleAppCapify.csproj.CoreCompileInputs.cache
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ConsoleAppCapify.dll
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\refint\ConsoleAppCapify.dll
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ConsoleAppCapify.pdb
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ConsoleAppCapify.genruntimeconfig.cache
+C:\Users\ellis\source\repos\ConsoleAppCapify\ConsoleAppCapify\obj\Debug\net10.0\ref\ConsoleAppCapify.dll
